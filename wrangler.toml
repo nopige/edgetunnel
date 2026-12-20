@@ -7,5 +7,3 @@ keep_vars = true
 binding = "KV"
 id = "302d4851145240e09cb4d537ed9ecf31"
 
-[observability]
-enabled = true
